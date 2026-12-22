@@ -9,8 +9,6 @@ Shopify is an e-commerce platform built using the MERN (MongoDB, Express, React,
 
 -Shopping Cart: Users can add products to their cart and proceed to checkout.
 
--Order Management: Users can view their order history and track their orders.
-
 -Admin Dashboard: Admins can manage products, categories, and orders.
 
 ## Technologies 💻
